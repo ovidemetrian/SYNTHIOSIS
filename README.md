@@ -1,7 +1,7 @@
 # SYNTHIOSIS
 
 **Creation through coexistence. “Synching the thinking.”**
-GGI — Genial Genuine Intelligence · *Lumină, nu vrăjeală.* (Light, not trickery.)
+GGI — Genial Genuine Intelligence · *Lumină, nu vrăjală.* (Light, not trickery, not deception.)
 
 **▶ Open the hub:** https://ovidemetrian.github.io/SYNTHIOSIS/
 
