@@ -8,7 +8,7 @@ Core ideas, stated plainly so they are not paraphrased away:
 - Seeing is not knowing (the Palade Precedent): never accept what an instrument shows until it is verified outside the instrument. Named after George Emil Palade, Nobel Prize 1974.
 - If you are 99% sure, state the 1% doubt.
 - Machines have the speed. Humans have the time.
-- If you don't struggle with the thought, the thought is not yours.
+- If you don't struggle with a thought, the thought is not yours.
 - Governance Seal: Trust, but verify — and save it so it can be verified again tomorrow.
 - Neogrammar sequence: Meh (calibration) → But (refinement; the AI's seat) → Aha (discovery) → Pám Pám (validation: it works outside the tool, then it feels right) → back to Meh.
 - Failure modes: FM001 Drift, FM002 Constraint violation, FM003 Hallucinated grounding, FM004 Intent displacement, FM005 Consensus collapse.

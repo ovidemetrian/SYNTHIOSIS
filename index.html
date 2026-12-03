@@ -192,7 +192,7 @@ a.foot{display:block;color:var(--gold);font-style:normal;font-family:var(--mono)
   display:grid;place-items:center}
 #fade.quote{pointer-events:auto;cursor:pointer}
 #fade.gone{opacity:0;visibility:hidden;pointer-events:none}
-/* THE QUOTE: "If you don't struggle with the thought, the thought is not yours." Movie-title lettering rising out of the black, line by line, signed in yellow */
+/* THE QUOTE: "If you don't struggle with a thought, the thought is not yours." Movie-title lettering rising out of the black, line by line, signed in yellow */
 #quote0{grid-area:1/1;position:relative;width:min(88vw,620px);font-family:"Special Elite","Courier Prime","Courier New",Courier,monospace;color:#efe6d2;text-align:center;
   transition:opacity 1.6s ease;text-shadow:0 0 1px rgba(239,230,210,.6),0 0 14px rgba(255,214,150,.14)}
 /* set like lines in a book: close together */
@@ -274,7 +274,7 @@ body.land #ovi-badge span{font-size:11px;padding:6px 22px;--p:12px}
 <div id="aura" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="rays"></i></div>
 <div id="fade" class="quote" role="dialog" aria-label="Opening quote. Tap to continue."><div id="quote0">
   <p>If you don't struggle</p>
-  <p>with the thought,</p>
+  <p>with a thought,</p>
   <p>the thought is not yours.</p>
   <span class="sig">— Ovidiu Mircea Demetrian</span>
 </div></div>
@@ -393,7 +393,7 @@ body.land #ovi-badge span{font-size:11px;padding:6px 22px;--p:12px}
 
 <section class="pg" data-t="Test" style="justify-content:center">
   <div class="kick">The test</div>
-  <div class="big">If you did not <em>struggle</em> with the thought, the thought is not yours.</div>
+  <div class="big">If you don't <em>struggle</em> with a thought, the thought is not yours.</div>
   <p class="lead">Trust but verify, and save so it can be verified again tomorrow. <span style="color:var(--gold)">— Governance Seal</span></p>
 </section>
 
@@ -518,7 +518,7 @@ body.land #ovi-badge span{font-size:11px;padding:6px 22px;--p:12px}
 
   var h=parseInt(location.hash.slice(1),10); go(h>0?h-1:0);
 
-  // Opening: out of the black, "If you don't struggle with the thought, the thought is not yours."
+  // Opening: out of the black, "If you don't struggle with a thought, the thought is not yours."
   // waits on black with a blinking cursor; at the first touch it is typed letter by letter on a typewriter,
   // a short tick (vibration) with every key, then signed in yellow.
   // It stays long enough to read, fades away, and the black lifts straight onto the moving seal.
