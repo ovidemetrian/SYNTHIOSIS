@@ -33,3 +33,6 @@ Ovidiu Mircea Demetrian (Ovi). AV systems integrator since 1994, independent AI 
 Single page · installable (PWA) · works offline · no trackers.
 
 © 2026 Ovidiu Mircea Demetrian. All rights reserved.
+
+## License
+© 2026 Ovidiu Demetrian (Ovi) / Media Content Delivery LLC. All rights reserved. See [LICENSE](LICENSE). No reuse, redistribution or AI training without written permission.
